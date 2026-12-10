@@ -14,7 +14,7 @@
     },
     "2026年12月": {
       "company_forecast": {
-        "sales": 4500000.0,
+        "sales": 4700000.0,
         "net_income": 340000.0,
         "eps": 270.87,
         "dividend": 125.0
@@ -24,7 +24,7 @@
         "operating_income": 518019.0,
         "ordinary_income": 504975.0,
         "net_income": 359746.0,
-        "eps": 291.50,
+        "eps": 291.5,
         "dividend": 134.0
       }
     }

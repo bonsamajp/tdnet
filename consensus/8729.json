@@ -14,10 +14,10 @@
     },
     "2027年03月": {
       "company_forecast": {
-        "sales": 1070000.0,
-        "operating_income": 29000.0,
-        "ordinary_income": 37000.0,
-        "net_income": 23000.0,
+        "sales": 1090000.0,
+        "operating_income": 20000.0,
+        "ordinary_income": 28000.0,
+        "net_income": 17000.0,
         "dividend": 8.0
       },
       "consensus_forecast": {
