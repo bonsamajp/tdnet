@@ -1,0 +1,34 @@
+{
+  "code": "2929",
+  "company": "ファーマフーズ",
+  "years": {
+    "2028年07月": {
+      "consensus_forecast": {
+        "sales": 63000.0,
+        "operating_income": 2730.0,
+        "ordinary_income": 3130.0,
+        "net_income": 2190.0,
+        "eps": 75.4,
+        "dividend": 25.0
+      }
+    },
+    "2027年07月": {
+      "company_forecast": {
+        "sales": 64000.0,
+        "operating_income": 3000.0,
+        "ordinary_income": 3400.0,
+        "net_income": 2200.0,
+        "eps": 75.75,
+        "dividend": 25.0
+      },
+      "consensus_forecast": {
+        "sales": 62800.0,
+        "operating_income": 2670.0,
+        "ordinary_income": 3070.0,
+        "net_income": 2150.0,
+        "eps": 74.03,
+        "dividend": 25.0
+      }
+    }
+  }
+}
