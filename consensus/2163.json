@@ -1,0 +1,24 @@
+{
+  "code": "2163",
+  "company": "アルトナー",
+  "years": {
+    "2027年01月": {
+      "company_forecast": {
+        "sales": 14021.0,
+        "operating_income": 2017.0,
+        "ordinary_income": 2001.0,
+        "net_income": 1248.0,
+        "eps": 58.85,
+        "dividend": 65.0
+      },
+      "consensus_forecast": {
+        "sales": 12000.0,
+        "operating_income": 1950.0,
+        "ordinary_income": 1950.0,
+        "net_income": 1320.0,
+        "eps": 124.23,
+        "dividend": 85.0
+      }
+    }
+  }
+}
