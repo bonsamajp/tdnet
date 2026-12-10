@@ -2,18 +2,32 @@
   "code": "1928",
   "company": "積水ハウス",
   "years": {
+    "2028年01月": {
+      "consensus_forecast": {
+        "sales": 4441780.0,
+        "operating_income": 368840.0,
+        "ordinary_income": 336650.0,
+        "net_income": 236300.0,
+        "eps": 364.43,
+        "dividend": 150.0
+      }
+    },
     "2027年01月": {
       "company_forecast": {
-        "sales": 4353000.0,
+        "sales": 4260000.0,
         "operating_income": 350000.0,
-        "ordinary_income": 314000.0,
-        "net_income": 218000.0
+        "ordinary_income": 316000.0,
+        "net_income": 224000.0,
+        "eps": 345.55,
+        "dividend": 145.0
       },
       "consensus_forecast": {
-        "sales": 4357064.0,
-        "operating_income": 358409.0,
-        "ordinary_income": 323009.0,
-        "net_income": 225545.0
+        "sales": 4266416.0,
+        "operating_income": 352560.0,
+        "ordinary_income": 317840.0,
+        "net_income": 225160.0,
+        "eps": 347.25,
+        "dividend": 145.0
       }
     }
   }
