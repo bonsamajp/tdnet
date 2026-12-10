@@ -1,0 +1,34 @@
+{
+  "code": "6966",
+  "company": "三井ハイテック",
+  "years": {
+    "2028年01月": {
+      "consensus_forecast": {
+        "sales": 271900.0,
+        "operating_income": 17150.0,
+        "ordinary_income": 17260.0,
+        "net_income": 12300.0,
+        "eps": 67.31,
+        "dividend": 21.0
+      }
+    },
+    "2027年01月": {
+      "company_forecast": {
+        "sales": 272000.0,
+        "operating_income": 19500.0,
+        "ordinary_income": 20000.0,
+        "net_income": 14500.0,
+        "eps": 79.34,
+        "dividend": 19.0
+      },
+      "consensus_forecast": {
+        "sales": 268300.0,
+        "operating_income": 20200.0,
+        "ordinary_income": 21310.0,
+        "net_income": 15300.0,
+        "eps": 83.72,
+        "dividend": 20.0
+      }
+    }
+  }
+}
