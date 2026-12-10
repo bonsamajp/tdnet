@@ -4,9 +4,10 @@
   "years": {
     "2027年03月": {
       "company_forecast": {
-        "sales": 145000.0,
-        "operating_income": 36500.0,
-        "net_income": 17000.0
+        "sales": 160000.0,
+        "operating_income": 48000.0,
+        "net_income": 22500.0,
+        "eps": 492.66
       },
       "consensus_forecast": {
         "sales": 145000.0,
