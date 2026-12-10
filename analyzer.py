@@ -383,14 +383,15 @@ def _download_xbrl(xbrl_url: str) -> str | None:
 # 計算ユーティリティ
 # ---------------------------------------------------------------------------
 
-def _divergence(actual: float, forecast: float) -> float | None:
-    if forecast == 0:
+def _divergence(actual: float | None, forecast: float | None) -> float | None:
+    # 登録データに項目がない（EPS・配当が未登録など）場合は比較しない
+    if actual is None or forecast is None or forecast == 0:
         return None
     return (actual - forecast) / abs(forecast) * 100
 
 
-def _progress(actual: float, forecast: float) -> float | None:
-    if forecast == 0:
+def _progress(actual: float | None, forecast: float | None) -> float | None:
+    if actual is None or forecast is None or forecast == 0:
         return None
     return actual / abs(forecast) * 100
 
